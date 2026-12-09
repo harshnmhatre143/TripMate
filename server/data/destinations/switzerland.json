@@ -1,0 +1,86 @@
+
+{
+  "destination": "Switzerland",
+  "country": "Switzerland",
+  "currency": "CHF",
+  "venues": [
+    {
+      "id": "swiss_001",
+      "name": "Jungfraujoch",
+      "category": "attraction",
+      "description": "Famous mountain destination known for glaciers and spectacular Alpine views.",
+      "pricePerPerson": 100,
+      "rating": 4.8,
+      "dietaryTags": [],
+      "openingTime": "08:00",
+      "closingTime": "17:00",
+      "latitude": 46.5475,
+      "longitude": 7.9850
+    },
+    {
+      "id": "swiss_002",
+      "name": "Lake Lucerne",
+      "category": "attraction",
+      "description": "Scenic lake surrounded by mountains, with boat trips and walking areas.",
+      "pricePerPerson": 0,
+      "rating": 4.7,
+      "dietaryTags": [],
+      "openingTime": "00:00",
+      "closingTime": "23:59",
+      "latitude": 47.0502,
+      "longitude": 8.3093
+    },
+    {
+      "id": "swiss_003",
+      "name": "Chalet Swiss Restaurant",
+      "category": "restaurant",
+      "description": "Restaurant serving traditional Swiss dishes and local specialties.",
+      "pricePerPerson": 35,
+      "rating": 4.3,
+      "dietaryTags": ["vegetarian"],
+      "openingTime": "11:30",
+      "closingTime": "22:00",
+      "latitude": 46.6863,
+      "longitude": 7.8586
+    },
+    {
+      "id": "swiss_004",
+      "name": "Restaurant Fritschi",
+      "category": "restaurant",
+      "description": "Traditional Swiss restaurant in Lucerne offering regional food.",
+      "pricePerPerson": 40,
+      "rating": 4.4,
+      "dietaryTags": ["vegetarian"],
+      "openingTime": "11:00",
+      "closingTime": "22:00",
+      "latitude": 47.0510,
+      "longitude": 8.3050
+    },
+    {
+      "id": "swiss_005",
+      "name": "Rhine Falls",
+      "category": "attraction",
+      "description": "One of Europe's largest waterfalls with viewing platforms and walking paths.",
+      "pricePerPerson": 5,
+      "rating": 4.7,
+      "dietaryTags": [],
+      "openingTime": "09:00",
+      "closingTime": "18:00",
+      "latitude": 47.6779,
+      "longitude": 8.6150
+    },
+    {
+      "id": "swiss_006",
+      "name": "Hiltl Restaurant",
+      "category": "restaurant",
+      "description": "Well-known vegetarian restaurant offering a wide variety of international food.",
+      "pricePerPerson": 30,
+      "rating": 4.5,
+      "dietaryTags": ["vegetarian", "vegan"],
+      "openingTime": "11:00",
+      "closingTime": "23:00",
+      "latitude": 47.3720,
+      "longitude": 8.5350
+    }
+  ]
+}

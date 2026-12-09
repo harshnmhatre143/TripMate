@@ -1,0 +1,86 @@
+
+{
+  "destination": "Jaipur",
+  "country": "India",
+  "currency": "INR",
+  "venues": [
+    {
+      "id": "jaipur_001",
+      "name": "Hawa Mahal",
+      "category": "attraction",
+      "description": "Iconic pink sandstone palace known for its unique honeycomb windows.",
+      "pricePerPerson": 50,
+      "rating": 4.6,
+      "dietaryTags": [],
+      "openingTime": "09:00",
+      "closingTime": "17:00",
+      "latitude": 26.9239,
+      "longitude": 75.8267
+    },
+    {
+      "id": "jaipur_002",
+      "name": "Amber Fort",
+      "category": "attraction",
+      "description": "Historic hilltop fort featuring beautiful courtyards and royal architecture.",
+      "pricePerPerson": 100,
+      "rating": 4.7,
+      "dietaryTags": [],
+      "openingTime": "08:00",
+      "closingTime": "17:30",
+      "latitude": 26.9855,
+      "longitude": 75.8513
+    },
+    {
+      "id": "jaipur_003",
+      "name": "City Palace",
+      "category": "attraction",
+      "description": "Royal palace complex showcasing Jaipur's history, art and architecture.",
+      "pricePerPerson": 200,
+      "rating": 4.5,
+      "dietaryTags": [],
+      "openingTime": "09:30",
+      "closingTime": "17:00",
+      "latitude": 26.9258,
+      "longitude": 75.8237
+    },
+    {
+      "id": "jaipur_004",
+      "name": "Chokhi Dhani",
+      "category": "restaurant",
+      "description": "Rajasthani cultural village offering traditional food and cultural experiences.",
+      "pricePerPerson": 800,
+      "rating": 4.4,
+      "dietaryTags": ["vegetarian"],
+      "openingTime": "17:00",
+      "closingTime": "23:00",
+      "latitude": 26.7695,
+      "longitude": 75.8600
+    },
+    {
+      "id": "jaipur_005",
+      "name": "Govind Dev Ji Temple",
+      "category": "attraction",
+      "description": "Famous Hindu temple dedicated to Lord Krishna in the City Palace complex.",
+      "pricePerPerson": 0,
+      "rating": 4.7,
+      "dietaryTags": [],
+      "openingTime": "05:00",
+      "closingTime": "21:00",
+      "latitude": 26.9255,
+      "longitude": 75.8230
+    },
+    {
+      "id": "jaipur_006",
+      "name": "Rawat Mishtan Bhandar",
+      "category": "restaurant",
+      "description": "Popular local restaurant known for Rajasthani snacks and traditional sweets.",
+      "pricePerPerson": 200,
+      "rating": 4.3,
+      "dietaryTags": ["vegetarian"],
+      "openingTime": "07:00",
+      "closingTime": "22:00",
+      "latitude": 26.9195,
+      "longitude": 75.7890
+    }
+  ]
+}

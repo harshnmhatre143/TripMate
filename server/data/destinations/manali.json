@@ -1,0 +1,86 @@
+
+{
+  "destination": "Manali",
+  "country": "India",
+  "currency": "INR",
+  "venues": [
+    {
+      "id": "manali_001",
+      "name": "Solang Valley",
+      "category": "attraction",
+      "description": "Beautiful mountain valley known for adventure activities and scenic views.",
+      "pricePerPerson": 500,
+      "rating": 4.6,
+      "dietaryTags": [],
+      "openingTime": "09:00",
+      "closingTime": "17:00",
+      "latitude": 32.3167,
+      "longitude": 77.1600
+    },
+    {
+      "id": "manali_002",
+      "name": "Hadimba Devi Temple",
+      "category": "attraction",
+      "description": "Historic wooden temple surrounded by beautiful cedar forests.",
+      "pricePerPerson": 0,
+      "rating": 4.5,
+      "dietaryTags": [],
+      "openingTime": "08:00",
+      "closingTime": "18:00",
+      "latitude": 32.2432,
+      "longitude": 77.1892
+    },
+    {
+      "id": "manali_003",
+      "name": "Old Manali Cafe",
+      "category": "restaurant",
+      "description": "Cozy cafe serving Indian and international food with mountain views.",
+      "pricePerPerson": 400,
+      "rating": 4.3,
+      "dietaryTags": ["vegetarian"],
+      "openingTime": "09:00",
+      "closingTime": "22:00",
+      "latitude": 32.2570,
+      "longitude": 77.1850
+    },
+    {
+      "id": "manali_004",
+      "name": "Cafe 1947",
+      "category": "restaurant",
+      "description": "Riverside cafe offering Italian food, music and scenic views.",
+      "pricePerPerson": 700,
+      "rating": 4.5,
+      "dietaryTags": ["vegetarian"],
+      "openingTime": "11:00",
+      "closingTime": "22:00",
+      "latitude": 32.2550,
+      "longitude": 77.1810
+    },
+    {
+      "id": "manali_005",
+      "name": "Vashisht Hot Water Springs",
+      "category": "attraction",
+      "description": "Natural hot water springs located in the peaceful village of Vashisht.",
+      "pricePerPerson": 0,
+      "rating": 4.4,
+      "dietaryTags": [],
+      "openingTime": "07:00",
+      "closingTime": "21:00",
+      "latitude": 32.2580,
+      "longitude": 77.1920
+    },
+    {
+      "id": "manali_006",
+      "name": "Johnson's Cafe",
+      "category": "restaurant",
+      "description": "Popular restaurant serving Indian and continental dishes in a relaxed setting.",
+      "pricePerPerson": 600,
+      "rating": 4.2,
+      "dietaryTags": ["vegetarian"],
+      "openingTime": "08:00",
+      "closingTime": "22:00",
+      "latitude": 32.2430,
+      "longitude": 77.1850
+    }
+  ]
+}

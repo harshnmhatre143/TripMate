@@ -1,0 +1,86 @@
+
+{
+  "destination": "Goa",
+  "country": "India",
+  "currency": "INR",
+  "venues": [
+    {
+      "id": "goa_001",
+      "name": "Baga Beach",
+      "category": "attraction",
+      "description": "Popular beach known for water sports and nightlife.",
+      "pricePerPerson": 300,
+      "rating": 4.5,
+      "dietaryTags": [],
+      "openingTime": "06:00",
+      "closingTime": "22:00",
+      "latitude": 15.5553,
+      "longitude": 73.7517
+    },
+    {
+      "id": "goa_002",
+      "name": "Fort Aguada",
+      "category": "attraction",
+      "description": "Historic Portuguese fort with beautiful sea views.",
+      "pricePerPerson": 100,
+      "rating": 4.4,
+      "dietaryTags": [],
+      "openingTime": "09:00",
+      "closingTime": "17:00",
+      "latitude": 15.4923,
+      "longitude": 73.7737
+    },
+    {
+      "id": "goa_003",
+      "name": "Anand Seafood Restaurant",
+      "category": "restaurant",
+      "description": "Seafood restaurant serving traditional Goan dishes.",
+      "pricePerPerson": 600,
+      "rating": 4.3,
+      "dietaryTags": [],
+      "openingTime": "12:00",
+      "closingTime": "23:00",
+      "latitude": 15.5500,
+      "longitude": 73.7600
+    },
+    {
+      "id": "goa_004",
+      "name": "Plant Pure Cafe",
+      "category": "restaurant",
+      "description": "Plant-based cafe offering vegan meals and drinks.",
+      "pricePerPerson": 450,
+      "rating": 4.6,
+      "dietaryTags": ["vegetarian", "vegan"],
+      "openingTime": "08:00",
+      "closingTime": "20:00",
+      "latitude": 15.5480,
+      "longitude": 73.7550
+    },
+    {
+      "id": "goa_005",
+      "name": "Goa Heritage Museum",
+      "category": "attraction",
+      "description": "Museum showcasing Goan history, art and culture.",
+      "pricePerPerson": 250,
+      "rating": 4.2,
+      "dietaryTags": [],
+      "openingTime": "10:00",
+      "closingTime": "18:00",
+      "latitude": 15.5270,
+      "longitude": 73.8300
+    },
+    {
+      "id": "goa_006",
+      "name": "Sunset View Cafe",
+      "category": "restaurant",
+      "description": "Casual cafe with sunset views and vegetarian options.",
+      "pricePerPerson": 350,
+      "rating": 4.1,
+      "dietaryTags": ["vegetarian"],
+      "openingTime": "15:00",
+      "closingTime": "22:00",
+      "latitude": 15.5600,
+      "longitude": 73.7500
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+
+{
+  "destination": "Bali",
+  "country": "Indonesia",
+  "currency": "IDR",
+  "venues": [
+    {
+      "id": "bali_001",
+      "name": "Uluwatu Temple",
+      "category": "attraction",
+      "description": "Beautiful sea temple located on a cliff overlooking the Indian Ocean.",
+      "pricePerPerson": 50000,
+      "rating": 4.7,
+      "dietaryTags": [],
+      "openingTime": "07:00",
+      "closingTime": "19:00",
+      "latitude": -8.8291,
+      "longitude": 115.0849
+    },
+    {
+      "id": "bali_002",
+      "name": "Tegallalang Rice Terrace",
+      "category": "attraction",
+      "description": "Famous green rice terraces offering beautiful landscapes and walking trails.",
+      "pricePerPerson": 25000,
+      "rating": 4.6,
+      "dietaryTags": [],
+      "openingTime": "07:00",
+      "closingTime": "18:00",
+      "latitude": -8.4312,
+      "longitude": 115.2792
+    },
+    {
+      "id": "bali_003",
+      "name": "Kuta Beach",
+      "category": "attraction",
+      "description": "Popular beach known for surfing, sunsets and lively surroundings.",
+      "pricePerPerson": 0,
+      "rating": 4.4,
+      "dietaryTags": [],
+      "openingTime": "00:00",
+      "closingTime": "23:59",
+      "latitude": -8.7185,
+      "longitude": 115.1686
+    },
+    {
+      "id": "bali_004",
+      "name": "Warung Babi Guling Ibu Oka",
+      "category": "restaurant",
+      "description": "Traditional Balinese restaurant famous for its local cuisine.",
+      "pricePerPerson": 60000,
+      "rating": 4.2,
+      "dietaryTags": [],
+      "openingTime": "11:00",
+      "closingTime": "18:00",
+      "latitude": -8.5069,
+      "longitude": 115.2625
+    },
+    {
+      "id": "bali_005",
+      "name": "Sisterfields Cafe",
+      "category": "restaurant",
+      "description": "Popular Seminyak cafe serving breakfast, brunch and international dishes.",
+      "pricePerPerson": 120000,
+      "rating": 4.5,
+      "dietaryTags": ["vegetarian"],
+      "openingTime": "07:00",
+      "closingTime": "18:00",
+      "latitude": -8.6810,
+      "longitude": 115.1560
+    },
+    {
+      "id": "bali_006",
+      "name": "Tirta Empul Temple",
+      "category": "attraction",
+      "description": "Historic Hindu water temple known for its sacred spring water.",
+      "pricePerPerson": 50000,
+      "rating": 4.6,
+      "dietaryTags": [],
+      "openingTime": "08:00",
+      "closingTime": "18:00",
+      "latitude": -8.4155,
+      "longitude": 115.3152
+    }
+  ]
+}
